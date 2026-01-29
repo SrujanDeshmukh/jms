@@ -1,0 +1,5 @@
+package com.example.jms.producer;
+
+public class OrderProducer {
+
+}

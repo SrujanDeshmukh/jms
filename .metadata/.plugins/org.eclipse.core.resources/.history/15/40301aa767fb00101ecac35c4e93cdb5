@@ -1,0 +1,5 @@
+package com.example.jms.consumer;
+
+public class OrderConsumer {
+
+}
